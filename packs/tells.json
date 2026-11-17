@@ -1,0 +1,22 @@
+{
+  "version": "1",
+  "note": "Phrases commonly over-used in machine-written English prose. These are SUGGESTIONS for rule review. Nothing here blocks a draft until the owner approves it for a profile. Compiled from widely documented word lists and our own corpus findings; a word is a fact, not a copyrighted work.",
+  "ai_tells": [
+    "delve", "delves", "delving", "tapestry", "testament to", "vibrant", "pivotal", "landscape of", "realm of",
+    "in today's", "in today's fast-paced", "in the ever-evolving", "ever-evolving", "it's worth noting", "it is worth noting",
+    "it's important to note", "it is important to note", "navigate the complexities", "navigating the", "unlock the",
+    "unleash", "elevate your", "embark on", "a journey of", "journey", "beacon of", "game-changer", "game changer",
+    "seamless", "seamlessly", "robust", "holistic", "multifaceted", "nuanced", "intricate", "intricacies",
+    "plays a crucial role", "plays a vital role", "plays a key role", "stands as a", "serves as a reminder",
+    "not just", "more than just", "whether you're", "from ... to ...", "look no further", "dive into", "deep dive",
+    "at the end of the day", "when it comes to", "in conclusion", "in summary", "overall,", "ultimately,",
+    "foster", "fosters", "fostering", "cultivate", "cultivating", "resonate", "resonates", "underscore", "underscores",
+    "meaningful", "rather than", "sense of", "a sense of", "gentle", "gently", "beautifully", "deeply",
+    "deceptively simple", "works beautifully", "warm and inviting", "safe space", "rich tapestry", "heartfelt",
+    "profound", "transformative", "harness the power", "the power of", "the beauty of", "the joy of"
+  ],
+  "register_markers": [
+    "furthermore", "moreover", "additionally", "consequently", "thus", "hence", "therefore",
+    "in order to", "due to the fact that", "with regard to", "utilization", "commence", "facilitate"
+  ]
+}

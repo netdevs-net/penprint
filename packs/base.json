@@ -1,0 +1,20 @@
+{
+  "name": "base",
+  "version": "1",
+  "description": "Formal-register markers reported as advice only. They show formal writing as often as machine writing, so they never change a verdict.",
+  "advice_phrases": [
+    "furthermore",
+    "moreover",
+    "additionally",
+    "consequently",
+    "thus",
+    "hence",
+    "therefore",
+    "in order to",
+    "due to the fact that",
+    "with regard to",
+    "utilization",
+    "commence",
+    "facilitate"
+  ]
+}
