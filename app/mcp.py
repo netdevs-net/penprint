@@ -107,7 +107,7 @@ def handle(msg: dict, be: Backend):
     def bad(code, m): return {"jsonrpc": "2.0", "id": mid, "error": {"code": code, "message": m}}
     if method == "initialize":
         return ok({"protocolVersion": PROTOCOL, "capabilities": {"tools": {"listChanged": False}}, "serverInfo": {"name": "penprint", "version": "0.2.0"},
-                   "instructions": "Check drafts against a writing-voice profile. Results are deterministic. Rules are approved by a person, never through this server."})
+                   "instructions": "Check drafts against a writing-voice profile. Results are deterministic. Rules are approved by a person, never through this server. Check only prose meant to be published in this voice, when the user asks for a check or the draft is one they asked you to write in it. Never check code, configuration, project documentation (README, CLAUDE.md, design notes), commit messages, chat replies or other people's writing."})
     if method == "ping":
         return ok({})
     if method == "tools/list":
