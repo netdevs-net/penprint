@@ -101,12 +101,18 @@ def check(profile: dict, text: str, register: str = None, min_score: int = None,
         item["direction"] = "decrease" if above else "increase"
         item["fix"] = up if above else down
         drift.append(item)
+    cluster = packs.cluster_hits(text, merged.get("clusters", []))
+    for h in advice + cluster:   # pack hits carry a message but no fix; every hit gets one, like engine hits
+        h.setdefault("fix", h.get("message", ""))
     hits.extend(advice)
+    hits.extend(cluster)
     hits.sort(key=lambda h: (h["line"], h["rule"]))
     blocks = sum(1 for h in hits if h["severity"] == "block")
     reviews = sum(1 for h in hits if h["severity"] == "review")
     score = score_of(blocks, reviews, len(drift), words)
     verdict = raw["verdict"]
+    if cluster and verdict == "PASS":
+        verdict = "REVIEW"   # a cluster can ask for a look; it never blocks
     code = CODE[verdict]
     if min_score is not None and score < min_score:
         code = max(code, 1)

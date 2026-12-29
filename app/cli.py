@@ -15,7 +15,7 @@ def render(res: dict, name: str) -> str:
     lines = []
     for h in res["hits"]:
         s = h["span"]
-        lines.append(f"{name}:{s['line']}:{s['col']}  {h['severity']:<6} {h['rule']:<20} {h['fix']}  | {h.get('excerpt', '')}")
+        lines.append(f"{name}:{s['line']}:{s['col']}  {h['severity']:<6} {h['rule']:<20} {h.get('fix') or h.get('message', '')}  | {h.get('excerpt', '')}")
     for d in res["drift"]:
         lines.append(f"{name}  review drift {d['metric']}: {d['observed']} (allowed {d['allowed']}). {d['fix']}")
     lines.append(f"verdict={res['verdict']} score={res['score']} words={res['words']} register={res['register']} profile={res['profile_hash']}")
